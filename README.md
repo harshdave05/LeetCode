@@ -26,4 +26,8 @@ Collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/harshdave05/LeetCode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0009-palindrome-number](https://github.com/harshdave05/LeetCode/tree/main/0009-palindrome-number/) | Easy |
 <!---LeetCode Topics End-->
